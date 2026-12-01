@@ -86,11 +86,11 @@
 ---
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#97](https://github.com/jkennethcarino/adobo/issues/97) in [jkennethcarino/adobo](https://github.com/jkennethcarino/adobo)
-2. ℹ️ Labeled issue [#97](https://github.com/jkennethcarino/adobo/issues/97) in [jkennethcarino/adobo](https://github.com/jkennethcarino/adobo)
-3. 🗣 Commented on [#59](https://github.com/wazeerc/PrevueMD/pull/59#issuecomment-6731607190) in [wazeerc/PrevueMD](https://github.com/wazeerc/PrevueMD)
-4. 🗣 Commented on [#2140](https://github.com/vicinaehq/vicinae/issues/2140#issuecomment-6731384322) in [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae)
-5. 🔒 Closed issue [#2140](https://github.com/vicinaehq/vicinae/issues/2140) in [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae)
+1. 🗣 Commented on [#19](https://github.com/wazeerc/FlagsGuessr/pull/19#issuecomment-7243595736) in [wazeerc/FlagsGuessr](https://github.com/wazeerc/FlagsGuessr)
+2. ❗ Opened issue [#97](https://github.com/jkennethcarino/adobo/issues/97) in [jkennethcarino/adobo](https://github.com/jkennethcarino/adobo)
+3. ℹ️ Labeled issue [#97](https://github.com/jkennethcarino/adobo/issues/97) in [jkennethcarino/adobo](https://github.com/jkennethcarino/adobo)
+4. 🗣 Commented on [#59](https://github.com/wazeerc/PrevueMD/pull/59#issuecomment-6731607190) in [wazeerc/PrevueMD](https://github.com/wazeerc/PrevueMD)
+5. 🗣 Commented on [#2140](https://github.com/vicinaehq/vicinae/issues/2140#issuecomment-6731384322) in [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae)
 <!--END_SECTION:activity-->
 
 ---
